@@ -52,7 +52,7 @@ HTML5
 
 📂 Project Structure
 
-
+```
 technoix-website/
 │
 ├── index.html
@@ -61,6 +61,7 @@ technoix-website/
 │   └── technology.jpg
 │
 └── README.md
+```
 
 
 
