@@ -1,269 +1,113 @@
-# Technoix-WebSite
+# Technoix | Personal Website
 
-# Technoix-Website 💻
+**Learn Today, Build Tomorrow.** 🚀
 
+A personal portfolio website built with HTML to introduce myself, showcase my programming projects, skills, and educational background.
 
-Technology World | Personal Web Project
+---
 
+## 🇬🇧 English
 
-A simple and beginner-friendly website built with HTML5 as part of my journey in Web Development.
+### 📌 About the Project
 
+Technoix Personal Website is a beginner web development project created to introduce me and showcase my journey in Computer Engineering, programming, and technology.
 
-This project introduces Technoix, showcases my technical skills, displays my programming projects, and provides a contact form.
+This project is currently developed using HTML, with plans to improve its design and functionality as I learn more about web development.
 
+### ✨ Features
 
-🚀 Features
+- Personal introduction
+- Technoix logo and branding
+- About Me section
+- Skills section
+- Projects showcase
+- Education section
+- Contact section with an HTML form
+- Navigation menu with section links
 
+### 🛠️ Technologies
 
+- HTML5
 
+### 📂 Project Structure
 
-Personal introduction
-
-
-Technology overview
-
-
-Social media links
-
-
-Technology image
-
-
-Technical skills list
-
-
-Projects table
-
-
-Contact form
-
-
-
-
-🛠️ Technologies Used
-
-
-
-
-HTML5
-
-
-
-
-📂 Project Structure
-
-```
-technoix-website/
+```text
+Technoix-Personal-Website/
 │
 ├── index.html
-│
-├── images/
-│   └── technology.jpg
-│
+├── Logo.png
+├── Hossein.png
 └── README.md
 ```
 
+### 🚀 Future Improvements
 
+- Add CSS for website styling.
+- Make the website responsive.
+- Add JavaScript functionality.
+- Improve the user interface and experience.
 
-🎯 Project Goals
+### 👨‍💻 Author
 
-
-
-
-Practice HTML fundamentals
-
-
-Improve web development skills
-
-
-Build a personal website
-
-
-Prepare for future CSS and JavaScript development
-
-
-
-
-🔮 Future Improvements
-
-
-
-
-CSS3 – Styling and responsive design
-
-
-JavaScript – Interactive features
-
-
-Responsive layout for mobile and desktop devices
-
-
-
-
-▶️ How to Run
-
-
-
-
-Clone the repository:
-
-
-
-
-git clone https://github.com/hosseinnazari01/technoix-website.git
-
-
-
-
-
-Open the project folder.
-
-
-Open index.html in your web browser.
-
-
-
-
-👨‍💻 Author
-
-
-Hossein Nazari
-
+**Hossein Nazari**
 
 Computer Engineering Student | Aspiring IT Specialist
 
+- GitHub: [hosseinnazari01](https://github.com/hosseinnazari01)
 
-GitHub: @hosseinnazari01
+---
 
+## 🇮🇷 فارسی
 
+### 📌 درباره پروژه
 
-وب‌سایت Technoix 💻
+پروژه Technoix Personal Website یک وب‌سایت شخصی و نمونه‌کار است که با استفاده از HTML ساخته شده است.
 
+هدف از این پروژه معرفی خودم، نمایش مهارت‌ها، پروژه‌های برنامه‌نویسی و سوابق تحصیلی من در حوزه مهندسی کامپیوتر و فناوری است.
 
-دنیای فناوری | پروژه شخصی طراحی وب
+این پروژه در حال حاضر با HTML توسعه داده شده و قرار است با یادگیری تکنولوژی‌های جدید وب، به‌مرور گسترش پیدا کند.
 
+### ✨ امکانات پروژه
 
-یک وب‌سایت ساده و مقدماتی که با استفاده از HTML5 و در مسیر یادگیری توسعه وب ساخته شده است.
+- معرفی شخصی
+- نمایش لوگو و برند Technoix
+- بخش درباره من
+- بخش مهارت‌ها
+- نمایش پروژه‌های برنامه‌نویسی
+- بخش تحصیلات
+- بخش تماس با من و فرم HTML
+- منوی ناوبری برای دسترسی به بخش‌های مختلف سایت
 
+### 🛠️ تکنولوژی‌های استفاده‌شده
 
-این پروژه با هدف معرفی برند Technoix، نمایش مهارت‌های فنی، معرفی پروژه‌های برنامه‌نویسی و ایجاد فرم تماس طراحی شده است.
+- HTML5
 
+### 📂 ساختار پروژه
 
-🚀 امکانات پروژه
-
-
-
-
-معرفی شخصی
-
-
-معرفی دنیای فناوری
-
-
-لینک شبکه‌های اجتماعی
-
-
-نمایش تصویر مرتبط با فناوری
-
-
-نمایش لیست مهارت‌های فنی
-
-
-جدول پروژه‌های برنامه‌نویسی
-
-
-فرم تماس
-
-
-
-
-🛠️ فناوری‌های استفاده‌شده
-
-
-
-
-HTML5
-
-
-
-
-📂 ساختار پروژه
-
-```
-technoix-website/
+```text
+Technoix-Personal-Website/
 │
 ├── index.html
-│
-├── images/
-│   └── technology.jpg
-│
+├── Logo.png
+├── Hossein.png
 └── README.md
 ```
 
+### 🚀 برنامه‌های توسعه آینده
 
-🎯 اهداف پروژه
+- طراحی ظاهر سایت با CSS
+- واکنش‌گرا کردن وب‌سایت برای موبایل و تبلت
+- اضافه کردن قابلیت‌های تعاملی با JavaScript
+- بهبود رابط کاربری و تجربه کاربری
 
+### 👨‍💻 سازنده پروژه
 
+**حسین نظری**
 
+دانشجوی مهندسی کامپیوتر | علاقه‌مند به حوزه فناوری اطلاعات
 
-تمرین مباحث پایه HTML
+- گیت‌هاب: [hosseinnazari01](https://github.com/hosseinnazari01)
 
+---
 
-تقویت مهارت‌های توسعه وب
-
-
-ساخت یک وب‌سایت شخصی
-
-
-آماده‌سازی پروژه برای توسعه با CSS و JavaScript
-
-
-
-
-🔮 برنامه توسعه آینده
-
-
-
-
-CSS3 – طراحی ظاهری و واکنش‌گرایی
-
-
-JavaScript – اضافه کردن قابلیت‌های تعاملی
-
-
-طراحی واکنش‌گرا برای موبایل و دسکتاپ
-
-
-
-
-▶️ نحوه اجرا
-
-
-۱. مخزن پروژه را دریافت کنید:
-
-
-git clone https://github.com/hosseinnazari01/technoix-website.git
-
-
-
-۲. وارد پوشه پروژه شوید.
-
-
-۳. فایل index.html را با مرورگر باز کنید.
-
-
-👨‍💻 سازنده
-
-
-حسین نظری
-
-
-دانشجوی مهندسی کامپیوتر | علاقه‌مند به توسعه وب و فناوری اطلاعات
-
-
-گیت‌هاب: @hosseinnazari01
-
-
-
-Learn Today, Build Tomorrow. 🚀
-
+**Technoix — Smart Solutions, Better Future.**
