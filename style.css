@@ -1,15 +1,25 @@
+```css
+/* =========================
+   Technoix Personal Website
+   Author: Hossein Nazari
+   ========================= */
+
+/* Global Settings */
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
     scroll-behavior: smooth;
 }
+
 body {
     background-color: #0b1120;
     color: #e2e8f0;
     font-family: Arial, sans-serif;
     line-height: 1.7;
 }
+
+/* Header */
 header {
     background-color: #111827;
     padding: 25px 8%;
@@ -114,7 +124,7 @@ button:hover {
     background-color: #0369a1;
 }
 
-
+/* Footer */
 footer {
     background-color: #111827;
     color: #94a3b8;
@@ -152,3 +162,4 @@ footer {
         font-size: 22px;
     }
 }
+```
