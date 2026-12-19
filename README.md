@@ -2,7 +2,7 @@
 
 **Learn Today, Build Tomorrow.** 🚀
 
-A personal portfolio website built with HTML to introduce myself, showcase my programming projects, skills, and educational background.
+A personal portfolio website built with HTML and CSS to introduce myself, showcase my programming projects, skills, and educational background.
 
 ---
 
@@ -12,7 +12,7 @@ A personal portfolio website built with HTML to introduce myself, showcase my pr
 
 Technoix Personal Website is a beginner web development project created to introduce me and showcase my journey in Computer Engineering, programming, and technology.
 
-This project is currently developed using HTML, with plans to improve its design and functionality as I learn more about web development.
+The project is developed using HTML5 and CSS3. It is continuously improving as I learn more about web development and modern website design.
 
 ### ✨ Features
 
@@ -24,17 +24,20 @@ This project is currently developed using HTML, with plans to improve its design
 - Education section
 - Contact section with an HTML form
 - Navigation menu with section links
+- Basic website styling using CSS
 
 ### 🛠️ Technologies
 
 - HTML5
+- CSS3
 
 ### 📂 Project Structure
 
 ```text
-Technoix-Personal-Website/
+Technoix-WebSite/
 │
-├── index.html
+├── Personal_WebSite.html
+├── style.css
 ├── Logo.png
 ├── Hossein.png
 └── README.md
@@ -42,10 +45,11 @@ Technoix-Personal-Website/
 
 ### 🚀 Future Improvements
 
-- Add CSS for website styling.
-- Make the website responsive.
+- Improve website styling with CSS.
+- Create a responsive layout for mobile and tablet devices.
 - Add JavaScript functionality.
-- Improve the user interface and experience.
+- Improve the user interface and user experience.
+- Add more programming projects.
 
 ### 👨‍💻 Author
 
@@ -61,11 +65,11 @@ Computer Engineering Student | Aspiring IT Specialist
 
 ### 📌 درباره پروژه
 
-پروژه Technoix Personal Website یک وب‌سایت شخصی و نمونه‌کار است که با استفاده از HTML ساخته شده است.
+پروژه Technoix Personal Website یک وب‌سایت شخصی و نمونه‌کار است که با استفاده از HTML و CSS توسعه داده شده است.
 
 هدف از این پروژه معرفی خودم، نمایش مهارت‌ها، پروژه‌های برنامه‌نویسی و سوابق تحصیلی من در حوزه مهندسی کامپیوتر و فناوری است.
 
-این پروژه در حال حاضر با HTML توسعه داده شده و قرار است با یادگیری تکنولوژی‌های جدید وب، به‌مرور گسترش پیدا کند.
+این پروژه در حال حاضر با استفاده از HTML5 و CSS3 توسعه داده می‌شود و هم‌زمان با یادگیری تکنولوژی‌های جدید وب، به‌مرور گسترش پیدا می‌کند.
 
 ### ✨ امکانات پروژه
 
@@ -77,17 +81,20 @@ Computer Engineering Student | Aspiring IT Specialist
 - بخش تحصیلات
 - بخش تماس با من و فرم HTML
 - منوی ناوبری برای دسترسی به بخش‌های مختلف سایت
+- طراحی اولیه ظاهر وب‌سایت با CSS
 
 ### 🛠️ تکنولوژی‌های استفاده‌شده
 
 - HTML5
+- CSS3
 
 ### 📂 ساختار پروژه
 
 ```text
-Technoix-Personal-Website/
+Technoix-WebSite/
 │
-├── index.html
+├── Personal_WebSite.html
+├── style.css
 ├── Logo.png
 ├── Hossein.png
 └── README.md
@@ -95,10 +102,11 @@ Technoix-Personal-Website/
 
 ### 🚀 برنامه‌های توسعه آینده
 
-- طراحی ظاهر سایت با CSS
+- بهبود طراحی ظاهری وب‌سایت با CSS
 - واکنش‌گرا کردن وب‌سایت برای موبایل و تبلت
 - اضافه کردن قابلیت‌های تعاملی با JavaScript
 - بهبود رابط کاربری و تجربه کاربری
+- اضافه کردن پروژه‌های برنامه‌نویسی بیشتر
 
 ### 👨‍💻 سازنده پروژه
 
