@@ -1,121 +1,48 @@
-# Technoix | Personal Website
+# <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=35&pause=1000&color=00F5FF&center=true&vCenter=true&width=600&lines=Welcome+to+Technoix;Welcome+to+my+Portfolio!" alt="Welcome to Technoix" />
 
-**Learn Today, Build Tomorrow.** 🚀
-
-A personal portfolio website built with HTML and CSS to introduce myself, showcase my programming projects, skills, and educational background.
-
----
-
-## 🇬🇧 English
-
-### 📌 About the Project
-
-Technoix Personal Website is a beginner web development project created to introduce me and showcase my journey in Computer Engineering, programming, and technology.
-
-The project is developed using HTML5 and CSS3. It is continuously improving as I learn more about web development and modern website design.
-
-### ✨ Features
-
-- Personal introduction
-- Technoix logo and branding
-- About Me section
-- Skills section
-- Projects showcase
-- Education section
-- Contact section with an HTML form
-- Navigation menu with section links
-- Basic website styling using CSS
-
-### 🛠️ Technologies
-
-- HTML5
-- CSS3
-
-### 📂 Project Structure
-
-```text
-Technoix-WebSite/
-│
-├── Personal_WebSite.html
-├── style.css
-├── Logo.png
-├── Hossein.png
-└── README.md
-```
-
-### 🚀 Future Improvements
-
-- Improve website styling with CSS.
-- Create a responsive layout for mobile and tablet devices.
-- Add JavaScript functionality.
-- Improve the user interface and user experience.
-- Add more programming projects.
-
-### 👨‍💻 Author
-
-**Hossein Nazari**
-
-Computer Engineering Student | Aspiring IT Specialist
-
-- GitHub: [hosseinnazari01](https://github.com/hosseinnazari01)
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=A855F7&center=true&vCenter=true&width=600&lines=Computer+Engineering+Student;Python+Developer;Web+Development+Learner" alt="Typing SVG" />
+</p>
 
 ---
 
-## 🇮🇷 فارسی
+## 👨‍💻 About Me
 
-### 📌 درباره پروژه
+Hi! I'm **Hossein Nazari**, a Computer Engineering student from Iran.
 
-پروژه Technoix Personal Website یک وب‌سایت شخصی و نمونه‌کار است که با استفاده از HTML و CSS توسعه داده شده است.
+I'm passionate about:
+- 💻 Programming
+- 🌐 Web Development
+- 🤖 Artificial Intelligence
+- 🐧 Linux and Networking
 
-هدف از این پروژه معرفی خودم، نمایش مهارت‌ها، پروژه‌های برنامه‌نویسی و سوابق تحصیلی من در حوزه مهندسی کامپیوتر و فناوری است.
+## 🛠️ Skills & Technologies
 
-این پروژه در حال حاضر با استفاده از HTML5 و CSS3 توسعه داده می‌شود و هم‌زمان با یادگیری تکنولوژی‌های جدید وب، به‌مرور گسترش پیدا می‌کند.
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,html,css,linux,git,github,vscode" alt="Skills" />
+</p>
 
-### ✨ امکانات پروژه
+## 🚀 My Projects
 
-- معرفی شخصی
-- نمایش لوگو و برند Technoix
-- بخش درباره من
-- بخش مهارت‌ها
-- نمایش پروژه‌های برنامه‌نویسی
-- بخش تحصیلات
-- بخش تماس با من و فرم HTML
-- منوی ناوبری برای دسترسی به بخش‌های مختلف سایت
-- طراحی اولیه ظاهر وب‌سایت با CSS
+Check out my projects in this repository and on my GitHub profile!
 
-### 🛠️ تکنولوژی‌های استفاده‌شده
+## 📫 Connect With Me
 
-- HTML5
-- CSS3
-
-### 📂 ساختار پروژه
-
-```text
-Technoix-WebSite/
-│
-├── Personal_WebSite.html
-├── style.css
-├── Logo.png
-├── Hossein.png
-└── README.md
-```
-
-### 🚀 برنامه‌های توسعه آینده
-
-- بهبود طراحی ظاهری وب‌سایت با CSS
-- واکنش‌گرا کردن وب‌سایت برای موبایل و تبلت
-- اضافه کردن قابلیت‌های تعاملی با JavaScript
-- بهبود رابط کاربری و تجربه کاربری
-- اضافه کردن پروژه‌های برنامه‌نویسی بیشتر
-
-### 👨‍💻 سازنده پروژه
-
-**حسین نظری**
-
-دانشجوی مهندسی کامپیوتر | علاقه‌مند به حوزه فناوری اطلاعات
-
-- گیت‌هاب: [hosseinnazari01](https://github.com/hosseinnazari01)
+<p align="center">
+  <a href="https://github.com/hosseinnazari01">
+    <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  <a href="https://www.linkedin.com/in/hosseinnazaritech/">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+</p>
 
 ---
 
-**Technoix — Smart Solutions, Better Future.**
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00F5FF,50:A855F7,100:FF00A8&height=120&section=footer" />
+</p>
+
+<p align="center">
+  ⭐ Thanks for visiting Technoix! ⭐
+</p>
