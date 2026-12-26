@@ -1,3 +1,49 @@
-<p align="center">
-  <img src="./technoix-rgb.svg" width="100%" alt="Technoix RGB">
-</p>
+
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="900" height="180"
+     viewBox="0 0 900 180">
+
+  <defs>
+    <linearGradient id="rainbow" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="red"/>
+      <stop offset="16%" stop-color="orange"/>
+      <stop offset="33%" stop-color="yellow"/>
+      <stop offset="50%" stop-color="lime"/>
+      <stop offset="66%" stop-color="cyan"/>
+      <stop offset="83%" stop-color="blue"/>
+      <stop offset="100%" stop-color="magenta"/>
+
+      <animateTransform
+        attributeName="gradientTransform"
+        type="rotate"
+        from="0 450 90"
+        to="360 450 90"
+        dur="5s"
+        repeatCount="indefinite"/>
+    </linearGradient>
+
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <rect width="900" height="180" rx="20" fill="#080b16"/>
+
+  <rect x="4" y="4" width="892" height="172"
+        rx="18" fill="none"
+        stroke="url(#rainbow)" stroke-width="4"/>
+
+  <text x="450" y="105"
+        text-anchor="middle"
+        font-family="Arial, sans-serif"
+        font-size="65"
+        font-weight="bold"
+        fill="url(#rainbow)"
+        filter="url(#glow)">
+    Technoix-WebSite
+  </text>
+</svg>
