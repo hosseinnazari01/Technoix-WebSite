@@ -81,5 +81,11 @@ Links to my GitHub, LinkedIn, email, and phone contact.
   <a href="https://github.com/hosseinnazari01">
     <img src="https://img.shields.io/badge/GitHub-FF00FF?style=for-the-badge&logo=github&logoColor=white"/>
   </a>
+
+<h2 align="center">🖥️ Website Preview</h2>
+
+<p align="center">
+  <img src="./screenshots/website.png" width="100%" alt="Technoix Website Preview">
+</p>
   <a href="https://www.linkedin.com/in/hosseinnazaritech/">
     <img src="https://img.shields.io/badge/LinkedIn-00FFFF
