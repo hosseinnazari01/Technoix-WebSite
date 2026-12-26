@@ -85,7 +85,7 @@ Links to my GitHub, LinkedIn, email, and phone contact.
   <h2 align="center">🖥️ Website Preview</h2>
 
 <p align="center">
-  <img src="./screenshots/Technoix _ Personal .png"
+  <img src="screenshots/screenshots/Technoix _ Personal .png"
        width="100%"
        alt="Technoix Website Preview">
 </p>
