@@ -79,8 +79,9 @@ Links to my GitHub, LinkedIn, email, and phone contact.
 
 <p align="center">
   <a href="https://github.com/hosseinnazari01">
-    <img src="https://img.shields.io/badge/GitHub-FF00FF?style=for-the-badge&logo=github&logoColor=white"/>
+    <img src="https://img.shields.io/badge/GitHub-Visit%20My%20Profile-ff00ff?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
   </a>
+</p>
 
   <h2 align="center">🖥️ Website Preview</h2>
 
