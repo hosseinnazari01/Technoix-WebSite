@@ -1,65 +1,52 @@
-# ⚡ TECHNΟIX
+<svg width="100%" height="150" viewBox="0 0 800 150" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="rainbow">
+      <stop offset="0%" stop-color="red"/>
+      <stop offset="16%" stop-color="orange"/>
+      <stop offset="33%" stop-color="yellow"/>
+      <stop offset="50%" stop-color="lime"/>
+      <stop offset="66%" stop-color="cyan"/>
+      <stop offset="83%" stop-color="blue"/>
+      <stop offset="100%" stop-color="magenta"/>
+    </linearGradient>
+  </defs>
+  <rect x="3" y="3" width="794" height="144" rx="20" fill="#080b16" stroke="url(#rainbow)" stroke-width="5"/>
+  <text x="400" y="88" text-anchor="middle" font-size="65" font-weight="bold" fill="url(#rainbow)">TECHNOIX</text>
+</svg>
+
+<h1 align="center">🌈 WELCOME TO TECHNOIX 🌈</h1>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=venom&height=250&color=0:00F5FF,50:7B2FF7,100:FF00A8&text=TECHNOIX&fontColor=FFFFFF&fontSize=70&animation=fadeIn&stroke=00F5FF&strokeWidth=2" width="100%" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=25&pause=700&color=FF00FF&center=true&vCenter=true&width=600&lines=Welcome+to+Technoix;Code+%7C+Create+%7C+Innovate;Explore+the+World+of+Technology" />
 </p>
-
-<h3 align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=20&duration=3000&pause=1000&color=00F5FF&center=true&vCenter=true&width=600&lines=Initializing+Technoix...;Welcome+to+my+digital+world;Code.+Create.+Innovate." />
-</h3>
 
 ---
 
-### 🧬 SYSTEM PROFILE
+## 🌈 ABOUT ME
 
-```yaml
-Name: Hossein Nazari
-Username: hosseinnazari01
-Role: Computer Engineering Student
-Location: Iran
-Interests:
-  - Programming
-  - Artificial Intelligence
-  - Web Development
-  - Linux
-Status: Learning and Building 🚀
-```
+**Hossein Nazari** | Computer Engineering Student
 
-### ⚙️ TECH STACK
+- 💻 Programming
+- 🌐 Web Development
+- 🤖 Artificial Intelligence
+- 🐧 Linux & Networking
+
+## 🎨 MY TECHNOLOGIES
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=python,html,css,linux,git,github,vscode" />
 </p>
 
-### 📡 CONNECT TO MY NETWORK
+## 🚀 MY GITHUB
 
 <p align="center">
-  <a href="https://github.com/hosseinnazari01">
-    <img src="https://img.shields.io/badge/GITHUB-00F5FF?style=for-the-badge&logo=github&logoColor=black" />
-  </a>
-  <a href="https://www.linkedin.com/in/hosseinnazaritech/">
-    <img src="https://img.shields.io/badge/LINKEDIN-A855F7?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-</p>
-
-### 💻 CURRENT MISSION
-
-- [x] Start learning programming
-- [x] Build my personal portfolio
-- [x] Learn Python and HTML
-- [ ] Master CSS
-- [ ] Build advanced projects
-
----
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:00F5FF,50:A855F7,100:FF00A8" width="100%" />
+  <img src="https://github-readme-stats.vercel.app/api?username=hosseinnazari01&show_icons=true&theme=radical" />
 </p>
 
 <p align="center">
-  <i>「 The future is written in code. 」</i>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF0000,15:FF7F00,30:FFFF00,45:00FF00,60:00FFFF,75:0000FF,90:8B00FF,100:FF00FF&height=120&section=footer" width="100%" />
 </p>
 
 <p align="center">
-  ⚡ POWERED BY CURIOSITY ⚡
+  🌈 EVERY COLOR. EVERY IDEA. EVERY POSSIBILITY. 🌈
 </p>
