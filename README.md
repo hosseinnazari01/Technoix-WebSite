@@ -181,7 +181,7 @@ Intersection Observer API
 Local Storage
 
 📂 Project Structure
-
+```
 Technoix-WebSite/
 │
 ├── Index.html
@@ -197,7 +197,7 @@ Technoix-WebSite/
 │
 ├── .gitattributes
 └── README.md
-
+```
 ⚙️ How to Run
 
 You can run the Technoix website locally on your computer.
